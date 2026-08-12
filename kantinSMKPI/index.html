@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Kantin SMK PI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <div class="container">
+            <h1>Kasir Kantin Sekolah SMK PI</h1>
+
+            <label>Nama Pembeli</label>
+            <input type="text" id="nama" placeholder="Masukan Nama">
+
+            <label>Pilih Produk</label>
+            <select id="produk">
+                <option value="50000">Nasi Goreng - Rp50.000</option>
+                <option value="55000">Mie Goreng - Rp55.000</option>
+                <option value="30000">Es Teh Manis Anget - Rp30.000</option>
+                <option value="35000">Juk Jerus - Rp35.000</option>
+            </select>
+
+            <label>Jumlah</label>
+            <input type="number" id="jumlah" value="1" min="1">
+
+            <button onclick="hitungTotal()">Hitung Total</button>
+
+            <div class="hasil">
+                <p>Nama : <span id="hasilNama">-</span></p>
+                <p>Total Harga : <span id="totalHarga">0</span></p>
+                <p>Diskon : <span id="diskon">0</span></p>
+                <p>Total Bayar : <span id="totalBayar">0</span></p>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
